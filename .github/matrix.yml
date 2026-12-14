@@ -5,7 +5,7 @@ macos_runners:
         destination:
           - platform=macOS
           - platform=iOS Simulator,name=iPhone 18 Pro
-          - platform=tvOS Simulator,name=Apple TV 4K (3rd generation)
+          - platform=tvOS Simulator,name=Apple TV 4K (4th generation)
   macos-26: # ref: https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md
     xcode:
       "26.6": # Swift 6.3
