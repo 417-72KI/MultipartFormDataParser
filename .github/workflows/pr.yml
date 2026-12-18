@@ -6,7 +6,7 @@ concurrency:
   group: ${{ github.ref }}-${{ github.workflow }}
   cancel-in-progress: true
 jobs:
-  call-shared:
+  pr:
     uses: 417-72KI/shared-workflows/.github/workflows/swift-package-pr.yml@main
     with:
       matrix-path: .github/workflows/matrix.yml
